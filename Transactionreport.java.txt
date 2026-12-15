@@ -1,0 +1,10 @@
+package reports;
+
+import transaction.Account;
+
+public class Transactionreport {
+    public void display(Account a) {
+        System.out.println("Account Number: " + a.accno);
+        System.out.println("Balance: " + a.balance);
+    }
+}
